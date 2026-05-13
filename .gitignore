@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# 环境变量
+.env
+
+# 向量数据库
+vector_db/
+
+# Pycharm
+.idea/
+
+# Conda
+.conda/
+
+# 系统文件
+.DS_Store
